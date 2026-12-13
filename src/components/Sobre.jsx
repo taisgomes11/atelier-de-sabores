@@ -50,11 +50,11 @@ function Sobre() {
       </div>
 
       <div className="sobre-imagem">
-        <img
-          src="/imagens/chefe.jpg"
-          alt="Chef em ambiente gastronômico profissional"
-          className="foto-chef"
-        />
+       <img
+  src={`${import.meta.env.BASE_URL}imagens/chefe.jpg`}
+  alt="Chef em ambiente gastronômico profissional"
+  className="foto-chef"
+/>
 
         <p>
           Cada prato conta uma história.
