@@ -1,171 +1,193 @@
- # Atelier de Sabores 🍽️
 
-## Sobre o projeto
+<h1 align="center">🍽️ Atelier de Sabores</h1>
 
-O **Atelier de Sabores** é um site institucional desenvolvido para uma empresa fictícia de gastronomia autoral, especializada em jantares privativos, eventos sofisticados e menus exclusivos.
+<h3 align="center">
+Gastronomia autoral e experiências exclusivas
+</h3>
 
-O projeto foi criado como trabalho final do curso de Programador Front-End, com o objetivo de aplicar conhecimentos de HTML, CSS, JavaScript e React na construção de uma interface moderna, responsiva, intuitiva e interativa.
+<p align="center">
+Aplicação web responsiva desenvolvida com React, JavaScript e Vite.
+</p>
 
-## Objetivo
+<p align="center">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
+</p>
 
-Apresentar os serviços gastronômicos da empresa, divulgar um portfólio de pratos e permitir que visitantes preencham um formulário para solicitar orçamentos.
+---
 
-O desenvolvimento priorizou a organização dos componentes, a identidade visual, a experiência do usuário e a aplicação prática de funcionalidades interativas.
+## 📌 Sobre o projeto
 
-## Tecnologias utilizadas
+O Atelier de Sabores é uma aplicação web institucional desenvolvida para uma empresa fictícia de gastronomia autoral, especializada em jantares privativos, eventos sofisticados e menus exclusivos.
 
-- **HTML5 e JSX:** estruturação semântica dos elementos da interface.
-- **CSS3:** estilização, identidade visual, organização do layout e responsividade.
-- **JavaScript:** lógica das funcionalidades, manipulação de dados, eventos e filtros.
-- **React:** construção da interface por componentes reutilizáveis.
-- **Vite:** ferramenta de desenvolvimento e compilação do projeto.
-- **Lucide React:** biblioteca de ícones utilizada na interface.
-- **Git e GitHub:** ferramentas para versionamento e hospedagem do código, quando utilizadas.
+O projeto foi desenvolvido como trabalho final do curso de Programador Front-End do SENAI e integra meu portfólio profissional de desenvolvimento de software.
 
-## Funcionalidades desenvolvidas
+A aplicação combina identidade visual, responsividade, componentização e interatividade, com foco na experiência do usuário.
 
-### 1. Menu de navegação
+## 🎯 Objetivos
 
-Menu com links para as seções Início, Sobre, Serviços, Portfólio e Contato.
+- Desenvolver uma aplicação web responsiva.
+- Aplicar conceitos de programação Front-End.
+- Construir componentes reutilizáveis com React.
+- Implementar funcionalidades interativas.
+- Simular uma solução digital para um negócio gastronômico.
+- Aplicar boas práticas de organização de código.
 
-Inclui menu hambúrguer para dispositivos móveis, utilizando o hook `useState` para controlar sua abertura e seu fechamento.
+## 🚀 Funcionalidades
 
-### 2. Página inicial
+- Menu de navegação responsivo.
+- Menu hambúrguer para dispositivos móveis.
+- Apresentação institucional da marca e da chef.
+- Cards reutilizáveis de serviços gastronômicos.
+- Galeria interativa de pratos.
+- Filtros dinâmicos por categoria.
+- Modal para visualização dos pratos.
+- Navegação entre imagens.
+- Formulário de contato com validação.
+- Mensagem de confirmação após o envio.
+- Layout adaptável a diferentes tamanhos de tela.
 
-Apresentação da identidade do Atelier de Sabores, com imagem de destaque, título, descrição e botão que direciona o visitante ao portfólio gastronômico.
+> O formulário possui finalidade demonstrativa, sem integração com Back-End, banco de dados ou serviço de e-mail.
 
-### 3. Sobre a Chef
+## 🛠️ Tecnologias utilizadas
 
-Seção institucional com apresentação da profissional, sua proposta gastronômica e seus diferenciais.
+| Tecnologia | Aplicação |
+|---|---|
+| HTML5 | Estrutura semântica |
+| CSS3 | Estilização e responsividade |
+| JavaScript | Lógica, eventos e manipulação de dados |
+| React | Componentização e gerenciamento de estados |
+| JSX | Construção dos componentes |
+| Vite | Ambiente de desenvolvimento e build |
+| Lucide React | Ícones da interface |
+| Git e GitHub | Versionamento e documentação |
 
-### 4. Serviços Gastronômicos
+## 🧠 Conceitos aplicados
 
-Apresentação dos principais serviços oferecidos pela empresa fictícia:
+- Componentização de interfaces.
+- Reutilização de componentes.
+- Passagem de propriedades (Props).
+- Gerenciamento de estados com useState.
+- Manipulação de eventos.
+- Renderização dinâmica de listas com map().
+- Filtragem de dados com filter().
+- Renderização condicional.
+- Formulários controlados.
+- Validação de campos.
+- Design responsivo.
+- Organização e separação de responsabilidades.
 
-- Jantares Privativos
-- Eventos Sofisticados
-- Menus Exclusivos
+## 📁 Arquitetura da aplicação
 
-Os serviços são exibidos por componentes reutilizáveis, com ícones e efeitos visuais.
+A aplicação utiliza componentes React para separar as responsabilidades de cada seção.
 
-### 5. Portfólio Gastronômico
+| Componente | Responsabilidade |
+|---|---|
+| Navbar.jsx | Menu de navegação |
+| Hero.jsx | Apresentação inicial |
+| Sobre.jsx | Apresentação da chef |
+| Especialidades.jsx | Serviços gastronômicos |
+| CardEspecialidade.jsx | Componente reutilizável de serviço |
+| Galeria.jsx | Galeria e filtros interativos |
+| CardPrato.jsx | Exibição dos pratos |
+| Contato.jsx | Formulário de contato |
+| Footer.jsx | Rodapé |
+| App.jsx | Composição da aplicação |
+| App.css | Estilização da aplicação |
 
-Galeria de fotografias dos pratos, organizada em categorias.
+Os recursos de imagem são armazenados no diretório public/imagens.
 
-O visitante pode selecionar uma categoria para visualizar os itens correspondentes. O filtro utiliza o método `filter()` do JavaScript, enquanto o método `map()` é utilizado para renderizar os cards.
-
-### 6. Modal interativo
-
-Ao selecionar a opção de visualizar um prato, o visitante pode abrir uma janela modal com imagem, nome, categoria e descrição.
-
-A interface também possui controles de navegação para avançar ou retornar entre os pratos.
-
-### 7. Formulário de contato
-
-Formulário para simulação de solicitação de orçamento, contendo:
-
-- Nome
-- E-mail
-- Mensagem
-
-Os campos são controlados pelo React com `useState`.
-
-A validação básica utiliza recursos do HTML5, como `required` e `type="email"`.
-
-Após o envio válido, os campos são limpos e uma mensagem de confirmação aparece na interface.
-
-**Observação:** o envio é demonstrativo. Não existe integração com servidor, banco de dados ou serviço de e-mail.
-
-## Organização do código
-
-O projeto utiliza uma arquitetura baseada em componentes React, separando as diferentes seções da interface.
-
-Entre os componentes desenvolvidos estão:
-
-- `Navbar.jsx` — menu de navegação.
-- `Hero.jsx` — apresentação inicial.
-- `Sobre.jsx` — apresentação da chef.
-- `Especialidades.jsx` — serviços gastronômicos.
-- `CardEspecialidade.jsx` — cards reutilizáveis de serviços.
-- `Galeria.jsx` — portfólio e funcionalidades interativas.
-- `CardPrato.jsx` — cards dos pratos.
-- `Contato.jsx` — formulário de contato.
-- `Footer.jsx` — rodapé.
-
-O arquivo `App.jsx` organiza a composição da interface, enquanto `App.css` e os demais arquivos de estilo definem a aparência visual.
-
-As imagens do projeto estão armazenadas na pasta `public/imagens`.
-
-## Como executar o projeto localmente
+## ⚙️ Como executar o projeto
 
 ### Pré-requisitos
 
-Ter o Node.js e o npm instalados no computador.
+- Node.js
+- npm
+- Git (opcional)
 
-### Passo 1 — Obter o projeto
+### 1. Clonar o repositório
 
-Baixe e extraia o arquivo ZIP do projeto ou clone o repositório, caso esteja publicado no GitHub.
+```bash
+git clone https://github.com/taisgomes11/atelier-de-sabores.git
+```
 
-### Passo 2 — Abrir no VS Code
+### 2. Acessar o diretório
 
-Abra a pasta principal do projeto no Visual Studio Code.
+```bash
+cd atelier-de-sabores
+```
 
-### Passo 3 — Instalar as dependências
-
-No terminal, execute:
+### 3. Instalar as dependências
 
 ```bash
 npm install
 ```
 
-### Passo 4 — Iniciar o servidor de desenvolvimento
+### 4. Executar a aplicação
 
 ```bash
 npm run dev
 ```
 
-No Windows PowerShell, caso exista bloqueio de execução de scripts, utilize:
+Acesse o endereço informado pelo Vite no terminal, geralmente:
+
+http://localhost:5173/
+
+### 5. Gerar a versão de produção
 
 ```bash
-npm.cmd run dev
+npm run build
 ```
 
-### Passo 5 — Acessar o site
+## 🧪 Testes e qualidade
 
-Abra no navegador o endereço local informado pelo Vite, geralmente:
+Checklist para validação funcional:
 
-`http://localhost:5173/`
+- [ ] Navegação entre seções.
+- [ ] Funcionamento do menu mobile.
+- [ ] Filtragem de pratos por categoria.
+- [ ] Abertura e fechamento do modal.
+- [ ] Navegação entre imagens.
+- [ ] Validação do formulário.
+- [ ] Mensagem de confirmação.
+- [ ] Responsividade.
+- [ ] Acessibilidade e navegação por teclado.
+- [ ] Verificação de erros no console.
+- [ ] Build de produção.
 
-## Testes e validações
+## 📈 Melhorias futuras
 
-Os testes previstos para a revisão final incluem:
+- Publicação da aplicação na internet.
+- Avaliação de performance com Lighthouse.
+- Aprimoramento da acessibilidade digital.
+- Implementação de testes automatizados.
+- Integração do formulário com uma API.
+- Integração com banco de dados.
+- Desenvolvimento de painel administrativo.
 
-- Navegação entre as seções.
-- Funcionamento dos botões e links.
-- Filtragem dos pratos por categoria.
-- Abertura e fechamento do modal.
-- Navegação pelas imagens.
-- Validação dos campos do formulário.
-- Exibição da confirmação após o envio.
-- Visualização em diferentes tamanhos de tela.
-- Verificação de imagens, textos e eventuais erros no console.
+## 🎓 Aprendizados
 
-## Acessibilidade e usabilidade
+O projeto permitiu consolidar conhecimentos de desenvolvimento Front-End, aplicando conceitos de lógica de programação, organização de componentes, gerenciamento de estados, manipulação de dados e desenvolvimento de interfaces responsivas.
 
-O projeto utiliza rótulos associados aos campos do formulário, elementos HTML semânticos e recursos de navegação adequados à interface.
+Também representa uma oportunidade de evolução para uma aplicação Full Stack, com futura integração entre Front-End, Back-End e banco de dados.
 
-A revisão final deve verificar também os textos alternativos das imagens, a navegação por teclado, os contrastes e o comportamento em dispositivos móveis.
+## 👩‍💻 Desenvolvedora
 
-## Considerações finais
+**Taís Gomes Souza**
 
-O desenvolvimento do Atelier de Sabores permitiu aplicar conceitos de programação Front-End em um projeto prático, integrando estrutura, estilização, lógica de programação e componentização.
+Engenheira de Telecomunicações | Data Analytics & BI | Desenvolvimento de Software
 
-O uso de React possibilitou organizar a interface em componentes reutilizáveis e desenvolver funcionalidades interativas, como filtros, modal, menu responsivo e formulário controlado.
-
-O projeto demonstra a construção de uma aplicação web voltada à experiência do usuário, com identidade visual consistente e organização de código.
+[GitHub](https://github.com/taisgomes11)
 
 ---
 
-**Projeto acadêmico — Curso de Programador Front-End**
+<p align="center">
+Desenvolvido como projeto final do curso de Programador Front-End — SENAI.
+</p>
 
-**Desenvolvido por:** Taís Gomes Souza
+<p align="center">
+Transformando conhecimento em soluções através da tecnologia. 🚀
+</p>
