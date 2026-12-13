@@ -2,140 +2,143 @@
 import { useState } from "react";
 import CardPrato from "./CardPrato";
 
-function Galeria() {
-  
-const pratos = [
-  {
-    id: 1,
-    nome: "Salgados Artesanais",
-    categoria: "Salgados",
-    imagem: "/imagens/Salgado.jpg",
-    descricao:
-      "Pequenas criações artesanais, preparadas com cuidado e ingredientes selecionados.",
-  },
-  {
-    id: 2,
-    nome: "Steak Tartare",
-    categoria: "Entradas",
-    imagem: "/imagens/tartar-01.png",
-    fotos: [
-      "/imagens/tartar-01.png",
-      "/imagens/tartar-02.png",
-      "/imagens/tartar-03.png",
-    ],
-    descricao:
-      "Steak Tartare apresentado em diferentes composições, com atenção à textura, aos acompanhamentos e a apresentação.",
-  },
-  {
-    id: 3,
-    nome: "Salgados Artesanais",
-    categoria: "Salgados",
-    imagem: "/imagens/Croissant.jpg",
-    descricao:
-      "Croissants de massa folhada, com camadas delicadas e acabamento dourado.",
-  },
-  {
-    id: 4,
-    nome: "Penne ao Pomodoro",
-    categoria: "Massas e Risotos",
-    imagem: "/imagens/penne-pomodoro.png",
-    descricao:
-      "Penne envolvido em molho de tomate, finalizado com ervas frescas.",
-  },
-  {
-    id: 5,
-    nome: "Massa com Camarões",
-    categoria: "Massas e Risotos",
-    imagem: "/imagens/massa-camaroes.png",
-    descricao:
-      "Massa com camarões e molho de tomate, em uma combinação de sabores marcantes.",
-  },
-  {
-    id: 6,
-    nome: "Massa Recheada",
-    categoria: "Massas e Risotos",
-    imagem: "/imagens/massa-recheada.png",
-    descricao:
-      "Massa recheada apresentada com molho cremoso e finalização delicada.",
-  },
-  {
-    id: 7,
-    nome: "Risoto Especial",
-    categoria: "Massas e Risotos",
-    imagem: "/imagens/risoto.png",
-    descricao:
-      "Risoto de textura cremosa, servido com apresentação elegante.",
-  },
-  {
-    id: 8,
-    nome: "Chocolate Artesanal",
-    categoria: "Confeitaria",
-    imagem: "/imagens/chocolate.png",
-    descricao:
-      "Preparação de chocolate com textura intensa, ideal para compor sobremesas especiais.",
-  },
-  {
-    id: 9,
-    nome: "Momentos Doces",
-    categoria: "Confeitaria",
-    imagem: "/imagens/sobremesa.jpg",
-    descricao:
-      "Doces artesanais com cobertura cremosa e apresentação acolhedora.",
-  },
-  {
-    id: 10,
-    nome: "Sobremesa Folhada",
-    categoria: "Confeitaria",
-    imagem: "/imagens/sobremesa-folhada.png",
-    descricao:
-      "Camadas crocantes de massa folhada, creme delicado e frutas frescas.",
-  },
-  {
-    id: 11,
-    nome: "Torta de Amêndoas",
-    categoria: "Confeitaria",
-    imagem: "/imagens/torta-amendoas.png",
-    descricao:
-      "Torta de acabamento dourado, com amêndoas laminadas e cobertura brilhante.",
-  },
-];
+// Gera o caminho correto das imagens em qualquer ambiente
+const caminhoImagem = (arquivo) => {
+  return `${import.meta.env.BASE_URL}imagens/${arquivo}`;
+};
 
+function Galeria() {
+
+  const pratos = [
+    {
+      id: 1,
+      nome: "Salgados Artesanais",
+      categoria: "Salgados",
+      imagem: caminhoImagem("Salgado.jpg"),
+      descricao:
+        "Pequenas criações artesanais, preparadas com cuidado e ingredientes selecionados.",
+    },
+    {
+      id: 2,
+      nome: "Steak Tartare",
+      categoria: "Entradas",
+      imagem: caminhoImagem("tartar-01.png"),
+      fotos: [
+        caminhoImagem("tartar-01.png"),
+        caminhoImagem("tartar-02.png"),
+        caminhoImagem("tartar-03.png"),
+      ],
+      descricao:
+        "Steak Tartare apresentado em diferentes composições, com atenção à textura, aos acompanhamentos e a apresentação.",
+    },
+    {
+      id: 3,
+      nome: "Salgados Artesanais",
+      categoria: "Salgados",
+      imagem: caminhoImagem("Croissant.jpg"),
+      descricao:
+        "Croissants de massa folhada, com camadas delicadas e acabamento dourado.",
+    },
+    {
+      id: 4,
+      nome: "Penne ao Pomodoro",
+      categoria: "Massas e Risotos",
+      imagem: caminhoImagem("penne-pomodoro.png"),
+      descricao:
+        "Penne envolvido em molho de tomate, finalizado com ervas frescas.",
+    },
+    {
+      id: 5,
+      nome: "Massa com Camarões",
+      categoria: "Massas e Risotos",
+      imagem: caminhoImagem("massa-camaroes.png"),
+      descricao:
+        "Massa com camarões e molho de tomate, em uma combinação de sabores marcantes.",
+    },
+    {
+      id: 6,
+      nome: "Massa Recheada",
+      categoria: "Massas e Risotos",
+      imagem: caminhoImagem("massa-recheada.png"),
+      descricao:
+        "Massa recheada apresentada com molho cremoso e finalização delicada.",
+    },
+    {
+      id: 7,
+      nome: "Risoto Especial",
+      categoria: "Massas e Risotos",
+      imagem: caminhoImagem("risoto.png"),
+      descricao:
+        "Risoto de textura cremosa, servido com apresentação elegante.",
+    },
+    {
+      id: 8,
+      nome: "Chocolate Artesanal",
+      categoria: "Confeitaria",
+      imagem: caminhoImagem("chocolate.png"),
+      descricao:
+        "Preparação de chocolate com textura intensa, ideal para compor sobremesas especiais.",
+    },
+    {
+      id: 9,
+      nome: "Momentos Doces",
+      categoria: "Confeitaria",
+      imagem: caminhoImagem("sobremesa.jpg"),
+      descricao:
+        "Doces artesanais com cobertura cremosa e apresentação acolhedora.",
+    },
+    {
+      id: 10,
+      nome: "Sobremesa Folhada",
+      categoria: "Confeitaria",
+      imagem: caminhoImagem("sobremesa-folhada.png"),
+      descricao:
+        "Camadas crocantes de massa folhada, creme delicado e frutas frescas.",
+    },
+    {
+      id: 11,
+      nome: "Torta de Amêndoas",
+      categoria: "Confeitaria",
+      imagem: caminhoImagem("torta-amendoas.png"),
+      descricao:
+        "Torta de acabamento dourado, com amêndoas laminadas e cobertura brilhante.",
+    },
+  ];
 
   const [categoria, setCategoria] = useState("Todos");
 
   // Guarda o prato escolhido para visualizar os detalhes
   const [pratoSelecionado, setPratoSelecionado] = useState(null);
 
-  
-const navegarPrato = (direcao) => {
-  const indiceAtual = pratosFiltrados.findIndex(
-    (prato) => prato.id === pratoSelecionado?.id
-  );
-
-  const proximoIndice =
-    (indiceAtual + direcao + pratosFiltrados.length) %
-    pratosFiltrados.length;
-
-  setPratoSelecionado(pratosFiltrados[proximoIndice]);
-};
-
-
-  const categorias = [ "Todos",
-  "Entradas",
-  "Massas e Risotos",
-  "Salgados",
-  "Confeitaria"];
+  const categorias = [
+    "Todos",
+    "Entradas",
+    "Massas e Risotos",
+    "Salgados",
+    "Confeitaria",
+  ];
 
   const pratosFiltrados = pratos.filter((prato) => {
     return categoria === "Todos" || prato.categoria === categoria;
   });
 
-  return (
-  <section
-    id="galeria"
-    className="container portfolio-container"
-  >
+  const navegarPrato = (direcao) => {
+    const indiceAtual = pratosFiltrados.findIndex(
+      (prato) => prato.id === pratoSelecionado?.id
+    );
 
+    const proximoIndice =
+      (indiceAtual + direcao + pratosFiltrados.length) %
+      pratosFiltrados.length;
+
+    setPratoSelecionado(pratosFiltrados[proximoIndice]);
+  };
+
+  return (
+    <section
+      id="galeria"
+      className="container portfolio-container"
+    >
       <span className="portfolio-destaque">
         CRIAÇÕES AUTORAIS
       </span>
@@ -194,38 +197,34 @@ const navegarPrato = (direcao) => {
               ×
             </button>
 
-            
-<div className="modal-imagem-container">
+            <div className="modal-imagem-container">
+              <img
+                src={pratoSelecionado.imagem}
+                alt={pratoSelecionado.nome}
+              />
 
-  <img
-    src={pratoSelecionado.imagem}
-    alt={pratoSelecionado.nome}
-  />
+              {pratosFiltrados.length > 1 && (
+                <>
+                  <button
+                    type="button"
+                    className="modal-seta modal-seta-esquerda"
+                    onClick={() => navegarPrato(-1)}
+                    aria-label="Prato anterior"
+                  >
+                    &#10094;
+                  </button>
 
-  {pratosFiltrados.length > 1 && (
-    <>
-      <button
-        type="button"
-        className="modal-seta modal-seta-esquerda"
-        onClick={() => navegarPrato(-1)}
-        aria-label="Prato anterior"
-      >
-        &#10094;
-      </button>
-
-      <button
-        type="button"
-        className="modal-seta modal-seta-direita"
-        onClick={() => navegarPrato(1)}
-        aria-label="Próximo prato"
-      >
-        &#10095;
-      </button>
-    </>
-  )}
-
-</div>
-
+                  <button
+                    type="button"
+                    className="modal-seta modal-seta-direita"
+                    onClick={() => navegarPrato(1)}
+                    aria-label="Próximo prato"
+                  >
+                    &#10095;
+                  </button>
+                </>
+              )}
+            </div>
 
             <span className="modal-categoria">
               {pratoSelecionado.categoria}
@@ -239,7 +238,6 @@ const navegarPrato = (direcao) => {
           </div>
         </div>
       )}
-
     </section>
   );
 }
